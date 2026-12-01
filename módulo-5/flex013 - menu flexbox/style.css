@@ -25,12 +25,13 @@ header {
 }
 
 header>h1 {
-  border: 1px dotted #000000;
+  /* border: 1px dotted #000000; */
   flex: 0 0 200px;
+  text-shadow: 1px 1px 0 #00000066;
 }
 
 header>nav {
-  border: 1px dotted #000000;
+  /* border: 1px dotted #000000; */
   display: flex;
   flex-flow: row wrap;
   justify-content: flex-end;
@@ -58,4 +59,20 @@ main {
   padding: 10px;
   border-radius: 10px;
   box-shadow: 2px 2px 3px #00000066;
+}
+
+@media screen and (max-width: 580px) {
+
+  header,
+  header>nav {
+    flex-flow: column nowrap;
+  }
+
+  header>h1 {
+    flex-basis: 50px;
+  }
+
+  header>nav>a {
+    width: 90vw;
+  }
 }
